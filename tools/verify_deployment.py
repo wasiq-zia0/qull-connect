@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Authenticated acceptance checks for the ten deployed Qull connectors.
+"""Authenticated acceptance checks for the ten deployed Household Desk connectors.
 
 Usage:
   python tools/verify_deployment.py --base-url https://api.example.com \

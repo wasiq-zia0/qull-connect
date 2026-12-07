@@ -1,4 +1,4 @@
-Maintain Qull Connect API documentation from the applications, not an embedded
+Maintain Household Desk API documentation from the applications, not an embedded
 or hand-authored specification. This file supersedes the original import brief.
 
 1. Read README.md, STATUS.md, docs/INTEGRATION.md, docs/DOMAIN_REVIEW.md and each

@@ -28,13 +28,13 @@ def install_api_contract(app, slug: str, title: str):
             "<!doctype html><html lang='en'><head><meta charset='utf-8'>"
             "<meta name='viewport' content='width=device-width,initial-scale=1'>"
             "<meta name='robots' content='noindex,nofollow'>"
-            "<title>Return to Qull Connect</title></head>"
+            "<title>Return to Household Desk</title></head>"
             "<body><main><h1>Return to your connector</h1>"
             "<p>Return to the conversation where you started payment setup. "
             "The connector will check Stripe to confirm whether your payment method was saved.</p>"
             "<p>Saving a payment method does not pay a service fee. "
             "Review the amount and authorize any fee in your connector.</p>"
-            "<p><a href='https://qull.io/connect/'>Qull Connect</a></p>"
+            "<p><a href='https://qull.io/connect/'>Household Desk</a></p>"
             "</main></body></html>",
             headers={
                 "Cache-Control": "no-store",
@@ -51,7 +51,7 @@ def install_api_contract(app, slug: str, title: str):
             title=title,
             version="1.0.0",
             description=(
-                "Qull Connect API. Supply a per-user API key in Authorization: Bearer <key>. "
+                "Household Desk API. Supply a per-user API key in Authorization: Bearer <key>. "
                 "Keys identify one customer; arbitrary platform/user-id headers are not accepted. "
                 "Payment setup opens hosted Stripe Checkout and does not charge a service fee. "
                 "Use the record's billing/status operation to verify setup, then explicitly "
