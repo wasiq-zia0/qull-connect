@@ -1,4 +1,4 @@
-# Qull Connect — actual service catalog
+# Household Desk service catalog
 
 Operated by Qull, Inc. Published contact: **wasiq@qull.io**.
 These are assisted workflows. The user takes the action with the landlord,

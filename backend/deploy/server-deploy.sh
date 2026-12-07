@@ -127,7 +127,7 @@ PY
   chown -R "qull-$slug:qull-$slug" "/var/lib/qull/$slug"
   cat > "/etc/systemd/system/qull-$slug.service" <<EOF
 [Unit]
-Description=Qull connector $slug REST and MCP
+Description=Household Desk connector $slug REST and MCP
 After=network-online.target
 Wants=network-online.target
 [Service]

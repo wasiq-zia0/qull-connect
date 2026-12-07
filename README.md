@@ -1,14 +1,10 @@
-# Qull Connect
+# Household Desk
 
-Ten services that prepare documents, calculations, guides, and checklists for
-consumer claims and household administration. This repository contains the
-backend applications, deployment tools, generated API contracts, public-page
-content, and Muse submission worksheets.
+Household Desk helps people handle the paperwork behind a delayed flight, a missing rental deposit, or a bill they want to challenge. Its ten tools turn the details someone provides into a claim pack, letter, calculation, or checklist they can review and use themselves.
 
-The services are assisted workflows: users supply and review their information,
-contact the relevant organization themselves, and confirm outcomes. They do
-not independently recover funds, cancel subscriptions, negotiate bills, file
-claims, or change account settings.
+**Start with an example.** [FlightPay](backend/eu261-flight-comp/README.md) walks through a flight disruption. [Deposit Recovery](backend/deposit-recovery/README.md) prepares a letter for a landlord. The [full catalog](connectors.md) lists what each tool delivers, what it costs, and what the user still needs to do.
+
+**Status** · Product preview. See the [release status](STATUS.md) for what has been tested and what still needs approval.
 
 ## Start here
 
